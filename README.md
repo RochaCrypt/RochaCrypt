@@ -60,6 +60,14 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
+**[College Board confirms data breach after unauthorized password changes](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)**  
+College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said…  
+<sub>`BleepingComputer`</sub>
+
+**[Q-Dir and DesktopOK Windows utilities compromised to push Python RAT](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)**  
+Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing…  
+<sub>`BleepingComputer`</sub>
+
 **[pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)**  
 Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being…  
 <sub>`The Hacker News`</sub>
@@ -83,14 +91,6 @@ A Vietnam-sponsored hacking group has been attributed to attacks targeting South
 **[Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks](https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks)**  
 The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage…  
 <sub>`Dark Reading`</sub>
-
-**[US Air Force cloud platform reportedly hacked in latest federal breach](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/)**  
-Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government…  
-<sub>`BleepingComputer`</sub>
-
-**[Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs](https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/)**  
-Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem…  
-<sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
 
