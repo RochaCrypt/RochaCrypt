@@ -60,6 +60,14 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
+**[Webz.io launches self-service dark web APIs with free monthly credits](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/)**  
+Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and…  
+<sub>`BleepingComputer`</sub>
+
+**[Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)**  
+The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air…  
+<sub>`SecurityWeek`</sub>
+
 **[College Board confirms data breach after unauthorized password changes](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)**  
 College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said…  
 <sub>`BleepingComputer`</sub>
@@ -83,14 +91,6 @@ Medical technology company Boston Scientific is sending data breach notices to i
 **[Unpatched Cacti zero-day with public PoC gives remote code execution](https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/)**  
 A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets…  
 <sub>`BleepingComputer`</sub>
-
-**[Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign](https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html)**  
-A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with…  
-<sub>`The Hacker News`</sub>
-
-**[Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks](https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks)**  
-The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage…  
-<sub>`Dark Reading`</sub>
 
 <!-- CYBER-NEWS:END -->
 
