@@ -60,6 +60,10 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
+**[Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)**  
+A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) SSH implementation that an attacker could exploit to…  
+<sub>`The Hacker News`</sub>
+
 **[New Balance Japan suffers breach exposing 3.7 million customer records](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)**  
 New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]  
 <sub>`BleepingComputer`</sub>
@@ -86,10 +90,6 @@ Cross-platform password manager pCloud Pass has confirmed it was targeted by a c
 
 **[pCloud confirms password manager hack after suspicious login alerts](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/)**  
 The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with…  
-<sub>`BleepingComputer`</sub>
-
-**[New Boston Scientific data breach exposes personal, medical info](https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/)**  
-Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]  
 <sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
