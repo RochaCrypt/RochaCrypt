@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)**  
-A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) SSH implementation that an attacker could exploit to…  
-<sub>`The Hacker News`</sub>
-
-**[New Balance Japan suffers breach exposing 3.7 million customer records](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)**  
-New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]  
+**[New Google Authenticator update locks iOS 27 users out of accounts](https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/)**  
+A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from…  
 <sub>`BleepingComputer`</sub>
 
-**[Webz.io launches self-service dark web APIs with free monthly credits](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/)**  
-Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and…  
+**[Android Fraud Toolkit Puts 182 Banks in Crosshairs](https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs)**  
+Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.  
+<sub>`Dark Reading`</sub>
+
+**[Google to stop blocking search history for users who opt not to share it for AI training](https://therecord.media/google-allows-search-history-users-opt-out-ai-training)**  
+Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a…  
+<sub>`The Record`</sub>
+
+**[Turnitin confirms student data exposed in education platform breach](https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/)**  
+Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to…  
 <sub>`BleepingComputer`</sub>
 
-**[Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)**  
-The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air…  
-<sub>`SecurityWeek`</sub>
+**[Ghana warns of cyberattacks on financial system amid banking disruptions](https://therecord.media/ghana-cyberattack-financial-system)**  
+Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.  
+<sub>`The Record`</sub>
 
-**[College Board confirms data breach after unauthorized password changes](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)**  
-College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said…  
+**[The CISO's Evolving Role: From Risk to Resilience](https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience)**  
+In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security…  
+<sub>`Dark Reading`</sub>
+
+**[German drugstore dm discloses Bazaarvoice customer data breach](https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/)**  
+German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service…  
 <sub>`BleepingComputer`</sub>
 
-**[Q-Dir and DesktopOK Windows utilities compromised to push Python RAT](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)**  
-Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing…  
-<sub>`BleepingComputer`</sub>
-
-**[pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)**  
-Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being…  
-<sub>`The Hacker News`</sub>
-
-**[pCloud confirms password manager hack after suspicious login alerts](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/)**  
-The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with…  
-<sub>`BleepingComputer`</sub>
+**['React2Keys' Campaign Plunders Org Credentials via React2Shell](https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell)**  
+An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and…  
+<sub>`Dark Reading`</sub>
 
 <!-- CYBER-NEWS:END -->
 
