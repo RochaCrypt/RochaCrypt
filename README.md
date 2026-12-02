@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[New Google Authenticator update locks iOS 27 users out of accounts](https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/)**  
-A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from…  
+**[Docker Sandboxes bug could leak AI API keys via malicious updates](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)**  
+A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker…  
 <sub>`BleepingComputer`</sub>
 
-**[Android Fraud Toolkit Puts 182 Banks in Crosshairs](https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs)**  
-Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.  
+**[Canada Spots AI Threats to Government Networks](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks)**  
+Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.  
 <sub>`Dark Reading`</sub>
 
-**[Google to stop blocking search history for users who opt not to share it for AI training](https://therecord.media/google-allows-search-history-users-opt-out-ai-training)**  
-Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a…  
+**[ArtexPot Looks to Turn Tables on AI Pen Testing Tool](https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool)**  
+Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.  
+<sub>`Dark Reading`</sub>
+
+**[Fake 2FA and AI apps on Microsoft Store hide backdoors](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/)**  
+Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between…  
+<sub>`BleepingComputer`</sub>
+
+**[UK probes suspected AI-powered cyberattack on pensions department](https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/)**  
+The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools…  
+<sub>`BleepingComputer`</sub>
+
+**[Russia’s VK sneaks back onto App Store disguised as an app for dog owners](https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app)**  
+VKontakte, often described as Russia’s equivalent of Facebook, returned to the App Store disguised as an app for dog owners. The company called it…  
 <sub>`The Record`</sub>
 
-**[Turnitin confirms student data exposed in education platform breach](https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/)**  
-Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to…  
-<sub>`BleepingComputer`</sub>
-
-**[Ghana warns of cyberattacks on financial system amid banking disruptions](https://therecord.media/ghana-cyberattack-financial-system)**  
-Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.  
+**[Italian security firm fined for alleged secret tracking of workers’ geolocations](https://therecord.media/securitalia-italy-security-company-fined-tracking-workers)**  
+Italy's Privacy Guarantor said security provider Sicuritalia broke worker protection laws by automatically detecting their geographic location every…  
 <sub>`The Record`</sub>
 
-**[The CISO's Evolving Role: From Risk to Resilience](https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience)**  
-In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security…  
-<sub>`Dark Reading`</sub>
-
-**[German drugstore dm discloses Bazaarvoice customer data breach](https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/)**  
-German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service…  
-<sub>`BleepingComputer`</sub>
-
-**['React2Keys' Campaign Plunders Org Credentials via React2Shell](https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell)**  
-An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and…  
-<sub>`Dark Reading`</sub>
+**[Government systems in Illinois, Alabama taken down after cybersecurity incidents](https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site)**  
+Cook County Illinois' Circuit Court faced a cyberattack and subsequent disruptions on Thanksgiving, and Alabama's state pension system had to take…  
+<sub>`The Record`</sub>
 
 <!-- CYBER-NEWS:END -->
 
