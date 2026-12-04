@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)**  
-A pro-Iranian group has been linked to a "sustained campaign" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater…  
+**[U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)**  
+The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware…  
 <sub>`The Hacker News`</sub>
 
-**[Osaic Wealth data breach impacts personal info of 3.3 million people](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)**  
-Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal…  
+**[Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)**  
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin…  
+<sub>`The Hacker News`</sub>
+
+**[DoorDash discloses data breach caused by AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)**  
+DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer…  
 <sub>`BleepingComputer`</sub>
 
-**[Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats](https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats)**  
-Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.  
+**[Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes](https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought)**  
+Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are…  
 <sub>`Dark Reading`</sub>
 
-**[Flock announces major staff reduction amid ongoing backlash](https://therecord.media/flock-safety-cameras-layoffs)**  
-Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its…  
-<sub>`The Record`</sub>
-
-**[Autonomous AI attack targeted Perplexity to steal cloud credentials](https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/)**  
-Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced…  
-<sub>`BleepingComputer`</sub>
-
-**[New TZRat Android malware silently livestreams victims’ screens](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/)**  
-A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing…  
-<sub>`BleepingComputer`</sub>
-
-**[Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP](https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp)**  
-AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.  
+**[Game Consoles, Smartwatches Lurk on Critical Networks](https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks)**  
+A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.  
 <sub>`Dark Reading`</sub>
 
-**[AI pentest tool used to breach ISP’s Linux servers, steal customer data](https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/)**  
-Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber…  
+**[Fake Meta Ads Manager apps in App Store stole Facebook accounts](https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/)**  
+Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]  
 <sub>`BleepingComputer`</sub>
+
+**[American Bar Association battles AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/)**  
+The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the…  
+<sub>`BleepingComputer`</sub>
+
+**[UK to Ban Ransom Payments & Mandate Incident Reporting](https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting)**  
+Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.  
+<sub>`Dark Reading`</sub>
 
 <!-- CYBER-NEWS:END -->
 
