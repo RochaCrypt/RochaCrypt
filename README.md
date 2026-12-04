@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)**  
-The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware…  
+**[Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)**  
+Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build…  
+<sub>`BleepingComputer`</sub>
+
+**[Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/)**  
+Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as…  
+<sub>`BleepingComputer`</sub>
+
+**[DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment](https://therecord.media/artificial-intelligence-doj-regulation)**  
+The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while…  
+<sub>`The Record`</sub>
+
+**[DoorDash says AI tools used to steal user data](https://therecord.media/doordash-data-breach-used-ai-tools)**  
+DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment…  
+<sub>`The Record`</sub>
+
+**[November's Outages Are a Resilience Wake-up Call](https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call)**  
+From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their…  
+<sub>`Dark Reading`</sub>
+
+**[Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)**  
+Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in…  
 <sub>`The Hacker News`</sub>
 
-**[Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)**  
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin…  
-<sub>`The Hacker News`</sub>
+**[In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities](https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/)**  
+Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR…  
+<sub>`SecurityWeek`</sub>
 
-**[DoorDash discloses data breach caused by AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)**  
-DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer…  
+**[Vibe hacking: AI lowers the bar for tinkerers and attackers](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)**  
+AI-assisted "vibe hacking" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital…  
 <sub>`BleepingComputer`</sub>
-
-**[Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes](https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought)**  
-Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are…  
-<sub>`Dark Reading`</sub>
-
-**[Game Consoles, Smartwatches Lurk on Critical Networks](https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks)**  
-A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.  
-<sub>`Dark Reading`</sub>
-
-**[Fake Meta Ads Manager apps in App Store stole Facebook accounts](https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/)**  
-Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]  
-<sub>`BleepingComputer`</sub>
-
-**[American Bar Association battles AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/)**  
-The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the…  
-<sub>`BleepingComputer`</sub>
-
-**[UK to Ban Ransom Payments & Mandate Incident Reporting](https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting)**  
-Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.  
-<sub>`Dark Reading`</sub>
 
 <!-- CYBER-NEWS:END -->
 
