@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)**  
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock…  
+**[Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/)**  
+Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure…  
+<sub>`BleepingComputer`</sub>
+
+**[British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead](https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/)**  
+She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns…  
+<sub>`SecurityWeek`</sub>
+
+**[OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)**  
+Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said…  
 <sub>`The Hacker News`</sub>
 
-**[G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)**  
-The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to…  
+**[FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)**  
+Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations…  
+<sub>`The Hacker News`</sub>
+
+**[GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)**  
+GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address…  
 <sub>`BleepingComputer`</sub>
 
-**[American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days](https://therecord.media/american-bar-extended-website-outage-ai-attacks)**  
-The ABA said its website has been subject to 'a high volume of AI-powered malicious activity" since November 24, and has no time frame for…  
-<sub>`The Record`</sub>
-
-**[Millions of PLCs At Risk From 40 New CODESYS Bugs](https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs)**  
-Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.  
-<sub>`Dark Reading`</sub>
-
-**[Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)**  
-Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build…  
+**[CTM360: Fake Google Play and App Store pages push casino scams](https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/)**  
+[...]  
 <sub>`BleepingComputer`</sub>
 
-**[Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/)**  
-Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as…  
-<sub>`BleepingComputer`</sub>
+**[Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)**  
+Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the…  
+<sub>`The Hacker News`</sub>
 
-**[DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment](https://therecord.media/artificial-intelligence-doj-regulation)**  
-The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while…  
-<sub>`The Record`</sub>
-
-**[DoorDash says AI tools used to steal user data](https://therecord.media/doordash-data-breach-used-ai-tools)**  
-DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment…  
-<sub>`The Record`</sub>
+**[The State of Cybersecurity in the Age of AI](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)**  
+Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud…  
+<sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
 
