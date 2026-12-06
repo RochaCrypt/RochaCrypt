@@ -60,6 +60,26 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
+**[ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/)**  
+An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to "hack back" and…  
+<sub>`BleepingComputer`</sub>
+
+**[Liberty Mutual investigates data breach after hackers email customers](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)**  
+Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing…  
+<sub>`BleepingComputer`</sub>
+
+**[Principal Financial Group hit by cyberattack, takes systems offline](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)**  
+Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for…  
+<sub>`BleepingComputer`</sub>
+
+**[FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/)**  
+The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector…  
+<sub>`BleepingComputer`</sub>
+
+**[Monash IVF data breach exposes fertility, patient data](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)**  
+Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of…  
+<sub>`BleepingComputer`</sub>
+
 **[Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)**  
 Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain…  
 <sub>`BleepingComputer`</sub>
@@ -71,26 +91,6 @@ Anthropic and OpenAI have disclosed that researchers at both companies independe
 **[British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead](https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/)**  
 She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns…  
 <sub>`SecurityWeek`</sub>
-
-**[OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)**  
-Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said…  
-<sub>`The Hacker News`</sub>
-
-**[FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)**  
-Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations…  
-<sub>`The Hacker News`</sub>
-
-**[GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)**  
-GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address…  
-<sub>`BleepingComputer`</sub>
-
-**[CTM360: Fake Google Play and App Store pages push casino scams](https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/)**  
-[...]  
-<sub>`BleepingComputer`</sub>
-
-**[Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)**  
-Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the…  
-<sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
 
