@@ -60,6 +60,10 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
+**[Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)**  
+Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain…  
+<sub>`BleepingComputer`</sub>
+
 **[Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/)**  
 Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure…  
 <sub>`BleepingComputer`</sub>
@@ -86,10 +90,6 @@ GL.iNet has confirmed it initiated reverse-shell connections to customer routers
 
 **[Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)**  
 Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the…  
-<sub>`The Hacker News`</sub>
-
-**[The State of Cybersecurity in the Age of AI](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)**  
-Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud…  
 <sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
