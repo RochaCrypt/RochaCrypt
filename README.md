@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[CISA Adds Critical Azure API Flaw to KEV Catalog](https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog)**  
-Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.  
-<sub>`Dark Reading`</sub>
-
-**[Hackers flood GitHub with fake Windows apps to spread infostealers](https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/)**  
-Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing…  
+**[Nestlé investigates cyberattack claimed by two hacking groups](https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/)**  
+Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems…  
 <sub>`BleepingComputer`</sub>
 
-**[Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/)**  
-Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]  
-<sub>`BleepingComputer`</sub>
+**[Kora Security Emerges From Stealth Mode With $20 Million in Funding](https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/)**  
+The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora…  
+<sub>`SecurityWeek`</sub>
 
-**[FBI: Artex Won't Wait for Human-Speed Containment Measures](https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures)**  
-A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed…  
-<sub>`Dark Reading`</sub>
+**[Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity](https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/)**  
+As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food…  
+<sub>`SecurityWeek`</sub>
 
-**[Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts](https://therecord.media/australia-under-16-social-media-ban-meta)**  
-A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.  
+**[Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack](https://therecord.media/agco-agriculture-company-ptx-hacked)**  
+Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.  
 <sub>`The Record`</sub>
 
-**[LG Energy Solution cyberattack disrupts global production](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/)**  
-LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]  
-<sub>`BleepingComputer`</sub>
-
-**[HashiCorp GitHub breach exposes keys used to publish software](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/)**  
-Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform…  
-<sub>`BleepingComputer`</sub>
-
-**[Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk)**  
-Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.  
+**[Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps](https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps)**  
+The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses…  
 <sub>`Dark Reading`</sub>
+
+**[California lawmakers push aggressive new AI safety legislation](https://therecord.media/california-lawmakers-push-ai-safety-legislation)**  
+The bill, released at the start of the state’s new legislative session, mandates that AI developers publish periodic reports documenting how much…  
+<sub>`The Record`</sub>
+
+**[SAP Patches Critical Flaws on December 2026 Patch Day](https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/)**  
+The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws…  
+<sub>`SecurityWeek`</sub>
+
+**[When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks](https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/)**  
+Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five…  
+<sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
 
