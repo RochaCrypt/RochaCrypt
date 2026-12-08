@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/)**  
-An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to "hack back" and…  
+**[CISA Adds Critical Azure API Flaw to KEV Catalog](https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog)**  
+Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.  
+<sub>`Dark Reading`</sub>
+
+**[Hackers flood GitHub with fake Windows apps to spread infostealers](https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/)**  
+Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing…  
 <sub>`BleepingComputer`</sub>
 
-**[Liberty Mutual investigates data breach after hackers email customers](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)**  
-Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing…  
+**[Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/)**  
+Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]  
 <sub>`BleepingComputer`</sub>
 
-**[Principal Financial Group hit by cyberattack, takes systems offline](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)**  
-Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for…  
+**[FBI: Artex Won't Wait for Human-Speed Containment Measures](https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures)**  
+A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed…  
+<sub>`Dark Reading`</sub>
+
+**[Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts](https://therecord.media/australia-under-16-social-media-ban-meta)**  
+A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.  
+<sub>`The Record`</sub>
+
+**[LG Energy Solution cyberattack disrupts global production](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/)**  
+LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]  
 <sub>`BleepingComputer`</sub>
 
-**[FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/)**  
-The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector…  
+**[HashiCorp GitHub breach exposes keys used to publish software](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/)**  
+Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform…  
 <sub>`BleepingComputer`</sub>
 
-**[Monash IVF data breach exposes fertility, patient data](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)**  
-Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of…  
-<sub>`BleepingComputer`</sub>
-
-**[Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)**  
-Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain…  
-<sub>`BleepingComputer`</sub>
-
-**[Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/)**  
-Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure…  
-<sub>`BleepingComputer`</sub>
-
-**[British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead](https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/)**  
-She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns…  
-<sub>`SecurityWeek`</sub>
+**[Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk)**  
+Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.  
+<sub>`Dark Reading`</sub>
 
 <!-- CYBER-NEWS:END -->
 
