@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[South Korea, Singapore, Hong Kong Scramble Following Financial Breaches](https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches)**  
-Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.  
-<sub>`Dark Reading`</sub>
-
-**[Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)**  
-Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for…  
-<sub>`Krebs on Security`</sub>
-
-**[Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness](https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/)**  
-Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used…  
-<sub>`BleepingComputer`</sub>
-
-**[Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes](https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes)**  
-December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed "NemesIIS."  
-<sub>`Dark Reading`</sub>
-
-**[AI-assisted hackers stole auth secrets in Apereo CAS attacks](https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/)**  
-A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an…  
-<sub>`BleepingComputer`</sub>
-
-**[AGCO cyberattack disrupts manufacturing, delays customer orders](https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/)**  
-AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations…  
-<sub>`BleepingComputer`</sub>
-
-**[Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem](https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem)**  
-Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and…  
-<sub>`Dark Reading`</sub>
-
-**[UK unveils rules to ban children under 16 from social media starting in May](https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media)**  
-The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.  
+**[International Bank of Commerce says hackers stole customer data before extortion threat](https://therecord.media/texas-bank-cyberattack-ransomware)**  
+The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its…  
 <sub>`The Record`</sub>
+
+**[Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html)**  
+Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations…  
+<sub>`The Hacker News`</sub>
+
+**['Dolos' AI Attack Hides Malicious Instructions Inside Images](https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images)**  
+The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.  
+<sub>`Dark Reading`</sub>
+
+**[Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)**  
+A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal…  
+<sub>`BleepingComputer`</sub>
+
+**[Linux Bug Enables Sandbox Escape in Claude Cowork](https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork)**  
+Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.  
+<sub>`Dark Reading`</sub>
+
+**[What Social Engineering Attacks in 2026 Taught Us About Identity Security](https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/)**  
+Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment…  
+<sub>`BleepingComputer`</sub>
+
+**[26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html)**  
+A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid…  
+<sub>`The Hacker News`</sub>
+
+**[New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html)**  
+Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target…  
+<sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
 
