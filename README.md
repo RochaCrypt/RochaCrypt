@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[Nestlé investigates cyberattack claimed by two hacking groups](https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/)**  
-Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems…  
-<sub>`BleepingComputer`</sub>
-
-**[Kora Security Emerges From Stealth Mode With $20 Million in Funding](https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/)**  
-The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora…  
-<sub>`SecurityWeek`</sub>
-
-**[Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity](https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/)**  
-As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food…  
-<sub>`SecurityWeek`</sub>
-
-**[Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack](https://therecord.media/agco-agriculture-company-ptx-hacked)**  
-Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.  
-<sub>`The Record`</sub>
-
-**[Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps](https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps)**  
-The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses…  
+**[South Korea, Singapore, Hong Kong Scramble Following Financial Breaches](https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches)**  
+Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.  
 <sub>`Dark Reading`</sub>
 
-**[California lawmakers push aggressive new AI safety legislation](https://therecord.media/california-lawmakers-push-ai-safety-legislation)**  
-The bill, released at the start of the state’s new legislative session, mandates that AI developers publish periodic reports documenting how much…  
-<sub>`The Record`</sub>
+**[Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)**  
+Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for…  
+<sub>`Krebs on Security`</sub>
 
-**[SAP Patches Critical Flaws on December 2026 Patch Day](https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/)**  
-The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws…  
-<sub>`SecurityWeek`</sub>
-
-**[When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks](https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/)**  
-Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five…  
+**[Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness](https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/)**  
+Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used…  
 <sub>`BleepingComputer`</sub>
+
+**[Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes](https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes)**  
+December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed "NemesIIS."  
+<sub>`Dark Reading`</sub>
+
+**[AI-assisted hackers stole auth secrets in Apereo CAS attacks](https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/)**  
+A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an…  
+<sub>`BleepingComputer`</sub>
+
+**[AGCO cyberattack disrupts manufacturing, delays customer orders](https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/)**  
+AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations…  
+<sub>`BleepingComputer`</sub>
+
+**[Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem](https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem)**  
+Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and…  
+<sub>`Dark Reading`</sub>
+
+**[UK unveils rules to ban children under 16 from social media starting in May](https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media)**  
+The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.  
+<sub>`The Record`</sub>
 
 <!-- CYBER-NEWS:END -->
 
