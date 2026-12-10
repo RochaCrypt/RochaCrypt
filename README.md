@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[International Bank of Commerce says hackers stole customer data before extortion threat](https://therecord.media/texas-bank-cyberattack-ransomware)**  
-The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its…  
-<sub>`The Record`</sub>
+**[AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says](https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/)**  
+The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in…  
+<sub>`SecurityWeek`</sub>
 
-**[Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html)**  
-Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations…  
-<sub>`The Hacker News`</sub>
-
-**['Dolos' AI Attack Hides Malicious Instructions Inside Images](https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images)**  
-The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.  
-<sub>`Dark Reading`</sub>
-
-**[Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)**  
-A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal…  
+**[ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix](https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/)**  
+ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other…  
 <sub>`BleepingComputer`</sub>
 
-**[Linux Bug Enables Sandbox Escape in Claude Cowork](https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork)**  
-Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.  
+**[10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs](https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/)**  
+The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS…  
+<sub>`SecurityWeek`</sub>
+
+**[Fortinet Warns of Exploited FortiManager Vulnerability](https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/)**  
+Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet…  
+<sub>`SecurityWeek`</sub>
+
+**[Glucose Monitor Bugs Could Open Door to Fatal Overdoses](https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses)**  
+Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes…  
 <sub>`Dark Reading`</sub>
 
-**[What Social Engineering Attacks in 2026 Taught Us About Identity Security](https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/)**  
-Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment…  
+**[The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It](https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html)**  
+Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it…  
+<sub>`The Hacker News`</sub>
+
+**[2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control](https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/)**  
+Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can…  
+<sub>`SecurityWeek`</sub>
+
+**[Microsoft fixes printing issues triggered by security updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/)**  
+Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security…  
 <sub>`BleepingComputer`</sub>
-
-**[26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html)**  
-A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid…  
-<sub>`The Hacker News`</sub>
-
-**[New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html)**  
-Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target…  
-<sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
 
