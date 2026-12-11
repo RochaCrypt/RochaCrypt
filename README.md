@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says](https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/)**  
-The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in…  
-<sub>`SecurityWeek`</sub>
-
-**[ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix](https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/)**  
-ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other…  
+**[Microsoft confirms Windows Hello issues after December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/)**  
+Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the…  
 <sub>`BleepingComputer`</sub>
 
-**[10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs](https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/)**  
-The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS…  
+**[Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says](https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/)**  
+The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised…  
 <sub>`SecurityWeek`</sub>
 
-**[Fortinet Warns of Exploited FortiManager Vulnerability](https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/)**  
-Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet…  
-<sub>`SecurityWeek`</sub>
-
-**[Glucose Monitor Bugs Could Open Door to Fatal Overdoses](https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses)**  
-Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes…  
-<sub>`Dark Reading`</sub>
-
-**[The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It](https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html)**  
-Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it…  
+**[GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)**  
+GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release…  
 <sub>`The Hacker News`</sub>
 
-**[2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control](https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/)**  
-Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can…  
-<sub>`SecurityWeek`</sub>
+**[Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates](https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html)**  
+The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon…  
+<sub>`The Hacker News`</sub>
 
-**[Microsoft fixes printing issues triggered by security updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/)**  
-Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security…  
+**[Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html)**  
+Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console…  
+<sub>`The Hacker News`</sub>
+
+**[Hackers reportedly breach US Cyber Command, target Pentagon](https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/)**  
+Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of…  
 <sub>`BleepingComputer`</sub>
+
+**[Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud](https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html)**  
+Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based…  
+<sub>`The Hacker News`</sub>
+
+**[Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html)**  
+Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been…  
+<sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
 
