@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[Microsoft confirms Windows Hello issues after December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/)**  
-Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the…  
+**[CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says](https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies)**  
+The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and…  
+<sub>`The Record`</sub>
+
+**[International Police Take Down Chaos Ransomware, Arrest 4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)**  
+It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.  
+<sub>`Dark Reading`</sub>
+
+**[Cyberattack on investment giant Principal bars millions from accessing retirement accounts](https://therecord.media/principal-investments-cyberattack-disruption-for-customers)**  
+After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.  
+<sub>`The Record`</sub>
+
+**[Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)**  
+Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of…  
 <sub>`BleepingComputer`</sub>
 
-**[Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says](https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/)**  
-The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised…  
-<sub>`SecurityWeek`</sub>
+**[Think tank rejects idea of Cyber Force, saying it would ‘create new seams’](https://therecord.media/nasem-report-rejects-idea-cyber-force)**  
+The National Academies of Sciences, Engineering, and Medicine (NASEM) said it "recommends adopting workforce and acquisition reforms but recommends…  
+<sub>`The Record`</sub>
 
-**[GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)**  
-GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release…  
-<sub>`The Hacker News`</sub>
-
-**[Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates](https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html)**  
-The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon…  
-<sub>`The Hacker News`</sub>
-
-**[Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html)**  
-Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console…  
-<sub>`The Hacker News`</sub>
-
-**[Hackers reportedly breach US Cyber Command, target Pentagon](https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/)**  
-Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of…  
+**[Logitech Harmony cloud outage leaves TV remotes unusable for days](https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/)**  
+Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes…  
 <sub>`BleepingComputer`</sub>
 
-**[Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud](https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html)**  
-Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based…  
-<sub>`The Hacker News`</sub>
+**[US Labor Department coordinating with states after cyberattacks on unemployment systems](https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident)**  
+The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first…  
+<sub>`The Record`</sub>
 
-**[Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html)**  
-Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been…  
-<sub>`The Hacker News`</sub>
+**[NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys)**  
+The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not…  
+<sub>`Dark Reading`</sub>
 
 <!-- CYBER-NEWS:END -->
 
