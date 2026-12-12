@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says](https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies)**  
-The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and…  
-<sub>`The Record`</sub>
-
-**[International Police Take Down Chaos Ransomware, Arrest 4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)**  
-It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.  
-<sub>`Dark Reading`</sub>
-
-**[Cyberattack on investment giant Principal bars millions from accessing retirement accounts](https://therecord.media/principal-investments-cyberattack-disruption-for-customers)**  
-After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.  
-<sub>`The Record`</sub>
-
-**[Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)**  
-Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of…  
+**[EVE Online data breach exposes players' real-world identities](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)**  
+Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their…  
 <sub>`BleepingComputer`</sub>
 
-**[Think tank rejects idea of Cyber Force, saying it would ‘create new seams’](https://therecord.media/nasem-report-rejects-idea-cyber-force)**  
-The National Academies of Sciences, Engineering, and Medicine (NASEM) said it "recommends adopting workforce and acquisition reforms but recommends…  
-<sub>`The Record`</sub>
-
-**[Logitech Harmony cloud outage leaves TV remotes unusable for days](https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/)**  
-Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes…  
+**[AI-powered cyberattacks can be disrupted by Tetris, Breakout](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/)**  
+AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an…  
 <sub>`BleepingComputer`</sub>
 
-**[US Labor Department coordinating with states after cyberattacks on unemployment systems](https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident)**  
-The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first…  
-<sub>`The Record`</sub>
+**[Mobile Apps Are on the Front Line of Financial Cybercrime](https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/)**  
+AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai…  
+<sub>`BleepingComputer`</sub>
 
-**[NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys)**  
-The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not…  
-<sub>`Dark Reading`</sub>
+**[Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)**  
+A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said…  
+<sub>`The Hacker News`</sub>
+
+**[HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)**  
+A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said…  
+<sub>`The Hacker News`</sub>
+
+**[NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)**  
+Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the…  
+<sub>`The Hacker News`</sub>
+
+**[AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million](https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/)**  
+The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub…  
+<sub>`SecurityWeek`</sub>
+
+**[Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html)**  
+Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source…  
+<sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
 
