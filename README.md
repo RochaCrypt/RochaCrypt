@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**['Operation Fake Badge' Targets Israelis for Remote System Takeover](https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover)**  
-The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise…  
-<sub>`Dark Reading`</sub>
-
-**[CISA warns of critical VMware vCenter Server flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/)**  
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware…  
+**[Luxury watchmaker OMEGA discloses data breach impacting customers](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)**  
+Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]  
 <sub>`BleepingComputer`</sub>
 
-**[New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html)**  
-Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The…  
-<sub>`The Hacker News`</sub>
-
-**[The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure](https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/)**  
-As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure…  
-<sub>`BleepingComputer`</sub>
-
-**[Privacy Is Hard. NIST Updates Framework to Make It Easier](https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help)**  
-Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.  
+**[Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks](https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks)**  
+Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit…  
 <sub>`Dark Reading`</sub>
 
-**[Czech PM blames years of security failures for Interior Ministry cyberattack](https://therecord.media/czech-republic-cyberattack-babis)**  
-Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted…  
+**[Hostelworld data breach exposes guest bookings, contact details](https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/)**  
+Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to…  
+<sub>`BleepingComputer`</sub>
+
+**[Warner plans AI focus as Senate Intel Committee chair](https://therecord.media/warner-senate-intelligence-ai)**  
+The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a…  
 <sub>`The Record`</sub>
 
-**[Recently Patched FortiWeb Vulnerability Comes Under Attack](https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/)**  
-Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post…  
-<sub>`SecurityWeek`</sub>
-
-**[Scottish health board warned twice before hackers stole two decades of patient data](https://therecord.media/nhs-cyberattack-scotland-ransomware)**  
-Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds…  
+**[CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug](https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS)**  
+Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by…  
 <sub>`The Record`</sub>
+
+**[Resy dining reservation service taken offline after security incident](https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/)**  
+Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven…  
+<sub>`BleepingComputer`</sub>
+
+**[Australia grapples with dozens of cyberattacks as PM blames AI](https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai)**  
+A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the…  
+<sub>`The Record`</sub>
+
+**[Hackers exploit critical FortiWeb flaw to create rogue admin accounts](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/)**  
+Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device…  
+<sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
 
