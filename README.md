@@ -60,6 +60,10 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
+**[US Justice Department confirms cyberattack amid AI hacking wave](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)**  
+The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered…  
+<sub>`BleepingComputer`</sub>
+
 **[Luxury watchmaker OMEGA discloses data breach impacting customers](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)**  
 Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]  
 <sub>`BleepingComputer`</sub>
@@ -87,10 +91,6 @@ Resy has confirmed it's investigating suspicious activity on its systems that kn
 **[Australia grapples with dozens of cyberattacks as PM blames AI](https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai)**  
 A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the…  
 <sub>`The Record`</sub>
-
-**[Hackers exploit critical FortiWeb flaw to create rogue admin accounts](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/)**  
-Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device…  
-<sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
 
