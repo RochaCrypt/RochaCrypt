@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[US Justice Department confirms cyberattack amid AI hacking wave](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)**  
-The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered…  
+**[Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability](https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/)**  
+Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post…  
+<sub>`SecurityWeek`</sub>
+
+**[Microsoft: Windows IIS2Bleed flaw now exploited in attacks](https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/)**  
+Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel…  
 <sub>`BleepingComputer`</sub>
 
-**[Luxury watchmaker OMEGA discloses data breach impacting customers](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)**  
-Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]  
+**[Abbott Data Breach Reportedly Impacts 14.5 Million People](https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/)**  
+Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data…  
+<sub>`SecurityWeek`</sub>
+
+**[Code Execution Flaw in Cisco Firewalls Exploited in Attacks](https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/)**  
+CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in…  
+<sub>`SecurityWeek`</sub>
+
+**[New GhostBroker Android malware uses 133 exploits to root devices](https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/)**  
+A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices…  
 <sub>`BleepingComputer`</sub>
 
-**[Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks](https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks)**  
-Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit…  
-<sub>`Dark Reading`</sub>
-
-**[Hostelworld data breach exposes guest bookings, contact details](https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/)**  
-Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to…  
-<sub>`BleepingComputer`</sub>
-
-**[Warner plans AI focus as Senate Intel Committee chair](https://therecord.media/warner-senate-intelligence-ai)**  
-The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a…  
+**[Scammers deploy new Android and iOS malware to target victims’ crypto savings](https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker)**  
+Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment…  
 <sub>`The Record`</sub>
 
-**[CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug](https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS)**  
-Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by…  
-<sub>`The Record`</sub>
+**[To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)**  
+The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security…  
+<sub>`The Hacker News`</sub>
 
-**[Resy dining reservation service taken offline after security incident](https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/)**  
-Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven…  
-<sub>`BleepingComputer`</sub>
-
-**[Australia grapples with dozens of cyberattacks as PM blames AI](https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai)**  
-A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the…  
-<sub>`The Record`</sub>
+**[Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html)**  
+Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious…  
+<sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
 
