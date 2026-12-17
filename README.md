@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability](https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/)**  
-Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post…  
-<sub>`SecurityWeek`</sub>
-
-**[Microsoft: Windows IIS2Bleed flaw now exploited in attacks](https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/)**  
-Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel…  
+**[Booking.com warns of third-party breach exposing ID verification data](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)**  
+Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal…  
 <sub>`BleepingComputer`</sub>
 
-**[Abbott Data Breach Reportedly Impacts 14.5 Million People](https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/)**  
-Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data…  
-<sub>`SecurityWeek`</sub>
+**[Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)**  
+A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login…  
+<sub>`The Hacker News`</sub>
 
-**[Code Execution Flaw in Cisco Firewalls Exploited in Attacks](https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/)**  
-CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in…  
-<sub>`SecurityWeek`</sub>
-
-**[New GhostBroker Android malware uses 133 exploits to root devices](https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/)**  
-A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices…  
-<sub>`BleepingComputer`</sub>
-
-**[Scammers deploy new Android and iOS malware to target victims’ crypto savings](https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker)**  
-Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment…  
+**[Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say](https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat)**  
+The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers…  
 <sub>`The Record`</sub>
 
-**[To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)**  
-The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security…  
+**[Redis suffers security breach exposing customer database backups](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/)**  
+Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]  
+<sub>`BleepingComputer`</sub>
+
+**[ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html)**  
+How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding…  
 <sub>`The Hacker News`</sub>
 
-**[Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html)**  
-Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious…  
-<sub>`The Hacker News`</sub>
+**[PHP Security Updates Resolve Critical Code Execution Vulnerabilities](https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/)**  
+The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security…  
+<sub>`SecurityWeek`</sub>
+
+**[Canada’s Alberta province says citizen data stolen during cyberattack](https://therecord.media/canada-alberta-cyberattack-data)**  
+More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed…  
+<sub>`The Record`</sub>
+
+**[Germany sends Android device alerts to Keenadu malware victims](https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/)**  
+Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to…  
+<sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
 
