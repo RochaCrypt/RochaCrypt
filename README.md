@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
+**[FreshBooks takes accounting platform offline after security threat](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/)**  
+Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers…  
+<sub>`BleepingComputer`</sub>
+
+**[Polish energy giants hit by cyberattacks disrupting gas station sales](https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/)**  
+Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]  
+<sub>`BleepingComputer`</sub>
+
+**[Side-channel attack could leak 1Password vault data to any site](https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/)**  
+A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to…  
+<sub>`BleepingComputer`</sub>
+
+**[Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack)**  
+Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited…  
+<sub>`Dark Reading`</sub>
+
+**[Italy passes social media bill for young teens, joining wave of countries banning access](https://therecord.media/italy-social-media-ban-children)**  
+Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in…  
+<sub>`The Record`</sub>
+
+**[New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)**  
+ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being…  
+<sub>`The Hacker News`</sub>
+
+**[Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)**  
+Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB…  
+<sub>`The Hacker News`</sub>
+
 **[British tax agency was hacked and never told 8.5 million people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)**  
 The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily…  
 <sub>`The Record`</sub>
-
-**[Polish energy giants report cyberattacks, warn of service disruptions, possible data theft](https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions)**  
-Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it…  
-<sub>`The Record`</sub>
-
-**[Chatbots Are Your Frontline and Your Biggest Risk](https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/)**  
-AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned…  
-<sub>`BleepingComputer`</sub>
-
-**[Time to Ownership Is Your Largest Hidden Delay in Reducing Risk](https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk)**  
-If your team can't report time to ownership, you need to build that metric.  
-<sub>`Dark Reading`</sub>
-
-**[In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/)**  
-Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw…  
-<sub>`SecurityWeek`</sub>
-
-**[Fake Job Interview Led to 1Password Data Breach](https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/)**  
-A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post…  
-<sub>`SecurityWeek`</sub>
-
-**[FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks](https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front)**  
-In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent…  
-<sub>`The Record`</sub>
-
-**[Amid Increasing Attacks, Small Businesses Need More Government Support](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support)**  
-The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.  
-<sub>`Dark Reading`</sub>
 
 <!-- CYBER-NEWS:END -->
 
