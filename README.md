@@ -60,6 +60,14 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
+**[Abbott Suffers 14M+ Data Breach & Class 1 Device Recall](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall)**  
+The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.  
+<sub>`Dark Reading`</sub>
+
+**[What We Missed: Chinese Code Found in Air Force's Platform One](https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one)**  
+In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new…  
+<sub>`Dark Reading`</sub>
+
 **[Booking.com warns of third-party breach exposing ID verification data](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)**  
 Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal…  
 <sub>`BleepingComputer`</sub>
@@ -83,14 +91,6 @@ How much work does a hacker actually have to do these days? Less than you might 
 **[PHP Security Updates Resolve Critical Code Execution Vulnerabilities](https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/)**  
 The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security…  
 <sub>`SecurityWeek`</sub>
-
-**[Canada’s Alberta province says citizen data stolen during cyberattack](https://therecord.media/canada-alberta-cyberattack-data)**  
-More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed…  
-<sub>`The Record`</sub>
-
-**[Germany sends Android device alerts to Keenadu malware victims](https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/)**  
-Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to…  
-<sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
 
