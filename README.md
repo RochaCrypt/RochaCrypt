@@ -60,6 +60,22 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
+**[GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware](https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/)**  
+Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware…  
+<sub>`BleepingComputer`</sub>
+
+**[Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)**  
+Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]  
+<sub>`BleepingComputer`</sub>
+
+**[Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)**  
+Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel…  
+<sub>`SecurityWeek`</sub>
+
+**[Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/)**  
+Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian…  
+<sub>`SecurityWeek`</sub>
+
 **[Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)**  
 A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero…  
 <sub>`The Hacker News`</sub>
@@ -74,22 +90,6 @@ The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, add
 
 **[Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)**  
 Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of…  
-<sub>`BleepingComputer`</sub>
-
-**[Hackers Hit 2 Polish Energy Companies, Cause Disruption](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption)**  
-Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.  
-<sub>`Dark Reading`</sub>
-
-**[FreshBooks takes accounting platform offline after security threat](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/)**  
-Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers…  
-<sub>`BleepingComputer`</sub>
-
-**[Polish energy giants hit by cyberattacks disrupting gas station sales](https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/)**  
-Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]  
-<sub>`BleepingComputer`</sub>
-
-**[Side-channel attack could leak 1Password vault data to any site](https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/)**  
-A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to…  
 <sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
