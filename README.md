@@ -60,12 +60,12 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware](https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/)**  
+**[Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)**  
 Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware…  
 <sub>`BleepingComputer`</sub>
 
 **[Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)**  
-Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]  
+Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]  
 <sub>`BleepingComputer`</sub>
 
 **[Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)**  
