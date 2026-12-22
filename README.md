@@ -60,36 +60,36 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[How SelectQuote Turned Compliance Into Better Access Control](https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control)**  
-Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.  
-<sub>`Dark Reading`</sub>
+**[Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)**  
+The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a…  
+<sub>`Krebs on Security`</sub>
 
-**[America's Cybersecurity Wake-Up Call](https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call)**  
-How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.  
-<sub>`Dark Reading`</sub>
-
-**[Quest Diagnostics Data Breach Impacts 2.45 Million People](https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/)**  
-Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest…  
-<sub>`SecurityWeek`</sub>
-
-**[Rail operator Eurostar discloses data breach involving third-party software provider](https://therecord.media/eurostar-cyberattack-europe-trains)**  
-European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a…  
-<sub>`The Record`</sub>
-
-**[Max-Severity Vulnerabilities Patched in Apache Traffic Server](https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/)**  
-Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched…  
-<sub>`SecurityWeek`</sub>
-
-**[Nestlé data breach exposed information of 1 million accounts](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)**  
-Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email…  
+**[Yazio data breach exposes personal data of 26.5 million users](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)**  
+Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26…  
 <sub>`BleepingComputer`</sub>
 
-**[Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)**  
-Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company…  
-<sub>`The Hacker News`</sub>
+**[1Password Breach Illustrates the Dangers of Fake Interviews](https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews)**  
+A phony "live coding challenge" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.  
+<sub>`Dark Reading`</sub>
 
-**[Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)**  
-Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week…  
+**[US unseals indictment of two alleged members of ShinyHunters cybercrime group](https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed)**  
+Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the…  
+<sub>`The Record`</sub>
+
+**[OpenAI pauses experimental AI model after agents plan wedding, go off-task](https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/)**  
+OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called…  
+<sub>`BleepingComputer`</sub>
+
+**[Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains](https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains)**  
+The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.  
+<sub>`Dark Reading`</sub>
+
+**[AI-powered ARTEX attacks target US chipmakers, federal agencies](https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/)**  
+An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations…  
+<sub>`BleepingComputer`</sub>
+
+**[Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)**  
+Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared…  
 <sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
