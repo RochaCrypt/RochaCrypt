@@ -60,37 +60,36 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)**  
-A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for…  
-<sub>`The Hacker News`</sub>
+**[(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)**  
+<sub>`Dark Reading`</sub>
 
-**[548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)**  
-The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old…  
-<sub>`The Hacker News`</sub>
+**[MoneyGram agrees to $5 million settlement after 2024 cyberattack](https://therecord.media/moneygram-new-york-state-5-million-settlement)**  
+New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment…  
+<sub>`The Record`</sub>
 
-**[Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)**  
-Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It…  
-<sub>`The Hacker News`</sub>
-
-**[Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk](https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/)**  
-Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to…  
-<sub>`SecurityWeek`</sub>
-
-**[Why Helpdesk Verification Has to Work Both Ways](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html)**  
-A Teams message arrives from "IT Service Desk." Teams marks the sender as external, but the request sounds routine. There's a problem with the…  
-<sub>`The Hacker News`</sub>
-
-**[Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)**  
-A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword…  
-<sub>`The Hacker News`</sub>
-
-**[Financial services giant Voya discloses data breach affecting advisors](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)**  
-American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal…  
+**[Casio says Yotpo breach exposed 1.35 million customer records](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/)**  
+Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]  
 <sub>`BleepingComputer`</sub>
 
-**[Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)**  
-The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its…  
+**[Australian agencies pause online services over holidays to thwart hackers](https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/)**  
+Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution…  
+<sub>`BleepingComputer`</sub>
+
+**[Carnegie Mellon, Duke Face AI-Assisted Cyberattacks](https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks)**  
+The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader…  
+<sub>`Dark Reading`</sub>
+
+**[City of Omaha confirms ransomware attack as states declare cyber emergencies](https://therecord.media/omaha-cyberattack-ransomware-nebraska)**  
+The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a…  
+<sub>`The Record`</sub>
+
+**[Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)**  
+Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using…  
 <sub>`The Hacker News`</sub>
+
+**[W3C resets all account passwords after hackers breach its systems](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)**  
+The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents…  
+<sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
 
