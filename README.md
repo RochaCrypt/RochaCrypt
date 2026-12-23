@@ -60,36 +60,36 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)**  
-Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]  
+**[DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)**  
+A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for…  
+<sub>`The Hacker News`</sub>
+
+**[548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)**  
+The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old…  
+<sub>`The Hacker News`</sub>
+
+**[Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)**  
+Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It…  
+<sub>`The Hacker News`</sub>
+
+**[Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk](https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/)**  
+Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to…  
+<sub>`SecurityWeek`</sub>
+
+**[Why Helpdesk Verification Has to Work Both Ways](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html)**  
+A Teams message arrives from "IT Service Desk." Teams marks the sender as external, but the request sounds routine. There's a problem with the…  
+<sub>`The Hacker News`</sub>
+
+**[Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)**  
+A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword…  
+<sub>`The Hacker News`</sub>
+
+**[Financial services giant Voya discloses data breach affecting advisors](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)**  
+American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal…  
 <sub>`BleepingComputer`</sub>
 
-**[Alleged ShinyHunters Members, BreachForums Founders Indicted](https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted)**  
-Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime…  
-<sub>`Dark Reading`</sub>
-
-**[Hackers breach Microsoft Cloud Partner environments at Dicker Data](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/)**  
-Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP)…  
-<sub>`BleepingComputer`</sub>
-
-**[Zero-Click RCE Chain Opens Devices to Takeover via Google Messages](https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages)**  
-A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.  
-<sub>`Dark Reading`</sub>
-
-**[Guitar Center says 4.3 million had payment card info stolen during Black Friday breach](https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach)**  
-The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on…  
-<sub>`The Record`</sub>
-
-**[German police investigate teen behind AI-built Prime Market drug platform](https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/)**  
-German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI…  
-<sub>`BleepingComputer`</sub>
-
-**[FTC sues Roblox, alleging it failed to protect children from predators](https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children)**  
-At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.  
-<sub>`The Record`</sub>
-
-**[Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)**  
-The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network…  
+**[Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)**  
+The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its…  
 <sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
