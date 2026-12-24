@@ -63,33 +63,33 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 **[(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)**  
 <sub>`Dark Reading`</sub>
 
-**[PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)**  
-Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and…  
+**[Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)**  
+Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that…  
 <sub>`BleepingComputer`</sub>
 
-**[CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)**  
-The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes…  
-<sub>`SecurityWeek`</sub>
-
-**[Three Movable Type Vulnerabilities Exploited in Attacks](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)**  
-The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in…  
-<sub>`SecurityWeek`</sub>
-
-**[ScyllaDB Cloud Breach Exposes Customer Data and Source Code](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)**  
-A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB…  
-<sub>`SecurityWeek`</sub>
-
-**[Microsoft shares mitigations for unpatched Windows SMB flaw](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)**  
-Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify…  
-<sub>`BleepingComputer`</sub>
-
-**[MongoDB warns of critical flaw enabling admin password resets](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)**  
-MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin…  
-<sub>`BleepingComputer`</sub>
-
-**[Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)**  
-Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target…  
+**[PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)**  
+PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print…  
 <sub>`The Hacker News`</sub>
+
+**[Pentagon turns to private sector to bolster offensive cyber capabilities](https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking)**  
+The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of…  
+<sub>`The Record`</sub>
+
+**[The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting](https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting)**  
+Security culture works best when the dull, essential routines become the easiest thing for people to do.  
+<sub>`Dark Reading`</sub>
+
+**[Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)**  
+The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of…  
+<sub>`The Hacker News`</sub>
+
+**[ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html)**  
+A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of…  
+<sub>`The Hacker News`</sub>
+
+**[KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)**  
+KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information…  
+<sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
 
