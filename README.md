@@ -63,32 +63,32 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 **[(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)**  
 <sub>`Dark Reading`</sub>
 
+**[In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)**  
+Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet…  
+<sub>`SecurityWeek`</sub>
+
+**[Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)**  
+Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked…  
+<sub>`The Hacker News`</sub>
+
+**[Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)**  
+An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which…  
+<sub>`The Hacker News`</sub>
+
+**[iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)**  
+A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set…  
+<sub>`The Hacker News`</sub>
+
+**[Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)**  
+A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used…  
+<sub>`The Hacker News`</sub>
+
+**[Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)**  
+Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload…  
+<sub>`The Hacker News`</sub>
+
 **[Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)**  
 Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that…  
-<sub>`BleepingComputer`</sub>
-
-**[PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)**  
-PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print…  
-<sub>`The Hacker News`</sub>
-
-**[Pentagon turns to private sector to bolster offensive cyber capabilities](https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking)**  
-The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of…  
-<sub>`The Record`</sub>
-
-**[The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting](https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting)**  
-Security culture works best when the dull, essential routines become the easiest thing for people to do.  
-<sub>`Dark Reading`</sub>
-
-**[Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)**  
-The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of…  
-<sub>`The Hacker News`</sub>
-
-**[ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html)**  
-A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of…  
-<sub>`The Hacker News`</sub>
-
-**[KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)**  
-KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information…  
 <sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
