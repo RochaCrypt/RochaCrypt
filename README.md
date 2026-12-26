@@ -63,6 +63,14 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 **[(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)**  
 <sub>`Dark Reading`</sub>
 
+**[Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)**  
+Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment…  
+<sub>`The Hacker News`</sub>
+
+**[WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)**  
+Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as…  
+<sub>`The Hacker News`</sub>
+
 **[INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)**  
 A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing…  
 <sub>`The Hacker News`</sub>
@@ -82,14 +90,6 @@ Adminer has released version 6.3.4 to close a critical flaw that allowed a visit
 **[Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)**  
 Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to…  
 <sub>`BleepingComputer`</sub>
-
-**[In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)**  
-Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet…  
-<sub>`SecurityWeek`</sub>
-
-**[Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)**  
-Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked…  
-<sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
 
