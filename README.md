@@ -63,6 +63,14 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 **[(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)**  
 <sub>`Dark Reading`</sub>
 
+**[Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)**  
+Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and…  
+<sub>`BleepingComputer`</sub>
+
+**[Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)**  
+Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system…  
+<sub>`BleepingComputer`</sub>
+
 **[Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)**  
 Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the…  
 <sub>`BleepingComputer`</sub>
@@ -81,14 +89,6 @@ Italian payments group Nexi has disclosed that it detected unauthorized access t
 
 **[WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)**  
 Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as…  
-<sub>`The Hacker News`</sub>
-
-**[INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)**  
-A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing…  
-<sub>`The Hacker News`</sub>
-
-**[Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)**  
-Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian…  
 <sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
