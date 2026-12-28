@@ -63,6 +63,10 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 **[(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)**  
 <sub>`Dark Reading`</sub>
 
+**[Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks](https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html)**  
+Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who…  
+<sub>`The Hacker News`</sub>
+
 **[Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)**  
 Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and…  
 <sub>`BleepingComputer`</sub>
@@ -85,10 +89,6 @@ Kali Linux released version 2026.4, its final update of the year, introducing fi
 
 **[Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)**  
 Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment…  
-<sub>`The Hacker News`</sub>
-
-**[WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)**  
-Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as…  
 <sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
