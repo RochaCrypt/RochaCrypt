@@ -63,33 +63,33 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 **[(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)**  
 <sub>`Dark Reading`</sub>
 
-**[Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks](https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html)**  
-Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who…  
-<sub>`The Hacker News`</sub>
-
-**[Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)**  
-Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and…  
+**[Anthropic removes Claude app system scanner after privacy backlash](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/)**  
+Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive…  
 <sub>`BleepingComputer`</sub>
 
-**[Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)**  
-Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system…  
+**[French law firm whose clients include Telegram’s Durov confirms cyberattack](https://therecord.media/france-cyberattack-ransomware-anubis)**  
+A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the…  
+<sub>`The Record`</sub>
+
+**[Microsoft to disable Exchange Online basic auth by default in January](https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/)**  
+Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]  
 <sub>`BleepingComputer`</sub>
 
-**[Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)**  
-Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the…  
+**[Microsoft Teams now lets admins block custom file extensions](https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/)**  
+Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security…  
 <sub>`BleepingComputer`</sub>
 
-**[Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)**  
-Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate…  
+**[Christmas cyberattack on Krakow disrupts parking payments, municipal services](https://therecord.media/krakow-poland-cyberattack-outages)**  
+A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving…  
+<sub>`The Record`</sub>
+
+**[Academic publishing giant Springer Nature hit by cyberattack](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/)**  
+Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on…  
 <sub>`BleepingComputer`</sub>
 
-**[Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/)**  
-Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous…  
-<sub>`BleepingComputer`</sub>
-
-**[Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)**  
-Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment…  
-<sub>`The Hacker News`</sub>
+**[Mistral AI Discloses Security Breach Affecting Vibe Users](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/)**  
+An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral…  
+<sub>`SecurityWeek`</sub>
 
 <!-- CYBER-NEWS:END -->
 
