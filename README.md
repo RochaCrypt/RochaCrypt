@@ -63,33 +63,33 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 **[(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)**  
 <sub>`Dark Reading`</sub>
 
-**[3 AI Adoption Risks That Can Be Corrected — If You Act Now](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now)**  
-Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors…  
-<sub>`Dark Reading`</sub>
-
-**[Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention](https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention)**  
-Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same…  
-<sub>`Dark Reading`</sub>
-
-**[Citrix says breach exposed customers’ device management credentials](https://therecord.media/citrix-cyberattack-breach-cloud)**  
-Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys…  
+**[Wyoming latest state to declare state of emergency after series of cyber intrusions](https://therecord.media/wyoming-state-government-cyberattacks)**  
+The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled…  
 <sub>`The Record`</sub>
 
-**[Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach](https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach)**  
-The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for…  
+**[PaperCut patches seven flaws exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)**  
+PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in…  
+<sub>`BleepingComputer`</sub>
+
+**[Sony notifies players their data may be used for AI training, months after changing privacy policy](https://therecord.media/playstation-privacy-policy-ai)**  
+Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.  
 <sub>`The Record`</sub>
 
-**[CISO Conversations: James Blake, CISO of CISOs](https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/)**  
-James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared…  
+**[Hackers exploit critical RCE flaw in ByteDance AI agent](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/)**  
+A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands…  
+<sub>`BleepingComputer`</sub>
+
+**[Google Working to Identify Hacker Who Stole Gemini AI Code](https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/)**  
+A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify…  
 <sub>`SecurityWeek`</sub>
 
-**[Red Hat Investigating Ansible Galaxy Hack](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/)**  
-A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The…  
-<sub>`SecurityWeek`</sub>
-
-**[Russia arrests cybersecurity executive suspected of spying for Ukraine](https://therecord.media/russia-ukraine-cyber-arrest-fsb)**  
-Russia’s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access…  
+**[Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty](https://therecord.media/starlink-hack-vienna-students)**  
+Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating…  
 <sub>`The Record`</sub>
+
+**[Wyoming declares state of emergency after flood of cyberattacks](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/)**  
+The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems…  
+<sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
 
