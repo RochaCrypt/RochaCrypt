@@ -63,33 +63,33 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 **[(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)**  
 <sub>`Dark Reading`</sub>
 
-**[Japan suspends some online services after My Number Portal breach](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/)**  
-Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially…  
-<sub>`BleepingComputer`</sub>
+**[3 AI Adoption Risks That Can Be Corrected — If You Act Now](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now)**  
+Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors…  
+<sub>`Dark Reading`</sub>
 
-**[Blackboard confirms security breach behind global LMS outage](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/)**  
-Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer…  
-<sub>`BleepingComputer`</sub>
+**[Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention](https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention)**  
+Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same…  
+<sub>`Dark Reading`</sub>
 
-**[HaloPSA urges self-hosted users to go offline amid zero-day attacks](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/)**  
-Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code…  
-<sub>`BleepingComputer`</sub>
-
-**[University of Arizona delays classes after cyberattack](https://therecord.media/arizona-cyberattack-university-ai)**  
-A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.  
+**[Citrix says breach exposed customers’ device management credentials](https://therecord.media/citrix-cyberattack-breach-cloud)**  
+Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys…  
 <sub>`The Record`</sub>
 
-**[Cyberattack disrupts access to hundreds of scientific journals](https://therecord.media/cyberattack-disrupts-access-to-science-journals)**  
-Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no…  
+**[Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach](https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach)**  
+The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for…  
 <sub>`The Record`</sub>
 
-**[Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees](https://therecord.media/cyberattack-targets-hamburg-hacker-conference)**  
-The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its…  
-<sub>`The Record`</sub>
+**[CISO Conversations: James Blake, CISO of CISOs](https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/)**  
+James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared…  
+<sub>`SecurityWeek`</sub>
 
-**[⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)**  
-Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for…  
-<sub>`The Hacker News`</sub>
+**[Red Hat Investigating Ansible Galaxy Hack](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/)**  
+A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The…  
+<sub>`SecurityWeek`</sub>
+
+**[Russia arrests cybersecurity executive suspected of spying for Ukraine](https://therecord.media/russia-ukraine-cyber-arrest-fsb)**  
+Russia’s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access…  
+<sub>`The Record`</sub>
 
 <!-- CYBER-NEWS:END -->
 
