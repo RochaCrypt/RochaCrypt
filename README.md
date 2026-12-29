@@ -63,33 +63,33 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 **[(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)**  
 <sub>`Dark Reading`</sub>
 
-**[Anthropic removes Claude app system scanner after privacy backlash](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/)**  
-Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive…  
+**[Japan suspends some online services after My Number Portal breach](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/)**  
+Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially…  
 <sub>`BleepingComputer`</sub>
 
-**[French law firm whose clients include Telegram’s Durov confirms cyberattack](https://therecord.media/france-cyberattack-ransomware-anubis)**  
-A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the…  
+**[Blackboard confirms security breach behind global LMS outage](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/)**  
+Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer…  
+<sub>`BleepingComputer`</sub>
+
+**[HaloPSA urges self-hosted users to go offline amid zero-day attacks](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/)**  
+Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code…  
+<sub>`BleepingComputer`</sub>
+
+**[University of Arizona delays classes after cyberattack](https://therecord.media/arizona-cyberattack-university-ai)**  
+A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.  
 <sub>`The Record`</sub>
 
-**[Microsoft to disable Exchange Online basic auth by default in January](https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/)**  
-Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]  
-<sub>`BleepingComputer`</sub>
-
-**[Microsoft Teams now lets admins block custom file extensions](https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/)**  
-Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security…  
-<sub>`BleepingComputer`</sub>
-
-**[Christmas cyberattack on Krakow disrupts parking payments, municipal services](https://therecord.media/krakow-poland-cyberattack-outages)**  
-A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving…  
+**[Cyberattack disrupts access to hundreds of scientific journals](https://therecord.media/cyberattack-disrupts-access-to-science-journals)**  
+Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no…  
 <sub>`The Record`</sub>
 
-**[Academic publishing giant Springer Nature hit by cyberattack](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/)**  
-Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on…  
-<sub>`BleepingComputer`</sub>
+**[Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees](https://therecord.media/cyberattack-targets-hamburg-hacker-conference)**  
+The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its…  
+<sub>`The Record`</sub>
 
-**[Mistral AI Discloses Security Breach Affecting Vibe Users](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/)**  
-An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral…  
-<sub>`SecurityWeek`</sub>
+**[⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)**  
+Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for…  
+<sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
 
