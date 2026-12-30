@@ -63,33 +63,33 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 **[(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)**  
 <sub>`Dark Reading`</sub>
 
-**[Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)**  
-An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation…  
+**[Slovakia confirms cyberattack on government systems](https://therecord.media/slovakia-cyberattack-government-office)**  
+Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a…  
+<sub>`The Record`</sub>
+
+**[Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/)**  
+Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring…  
+<sub>`BleepingComputer`</sub>
+
+**[AI agents breached dozens of systems in Uzbekistan hacking campaign](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan)**  
+A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in…  
+<sub>`The Record`</sub>
+
+**[26-year-old Linux glibc flaw gives hackers root on most distros](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/)**  
+A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations…  
+<sub>`BleepingComputer`</sub>
+
+**[New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)**  
+Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can…  
 <sub>`The Hacker News`</sub>
 
-**[Why One-Size-Fits-All AI Governance Fails in APAC](https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac)**  
-Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge…  
-<sub>`Dark Reading`</sub>
-
-**[Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)**  
-KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on…  
-<sub>`Krebs on Security`</sub>
-
-**[Wyoming latest state to declare state of emergency after series of cyber intrusions](https://therecord.media/wyoming-state-government-cyberattacks)**  
-The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled…  
-<sub>`The Record`</sub>
-
-**[PaperCut patches seven flaws exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)**  
-PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in…  
+**[Coinbase says Christmas Day hack didn't affect customer funds](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/)**  
+Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any…  
 <sub>`BleepingComputer`</sub>
 
-**[Sony notifies players their data may be used for AI training, months after changing privacy policy](https://therecord.media/playstation-privacy-policy-ai)**  
-Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.  
-<sub>`The Record`</sub>
-
-**[Hackers exploit critical RCE flaw in ByteDance AI agent](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/)**  
-A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands…  
-<sub>`BleepingComputer`</sub>
+**[Oscar Health Data Breaches Impact 8.1 Million People](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)**  
+Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data…  
+<sub>`SecurityWeek`</sub>
 
 <!-- CYBER-NEWS:END -->
 
