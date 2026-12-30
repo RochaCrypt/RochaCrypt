@@ -63,6 +63,18 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 **[(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)**  
 <sub>`Dark Reading`</sub>
 
+**[Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)**  
+An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation…  
+<sub>`The Hacker News`</sub>
+
+**[Why One-Size-Fits-All AI Governance Fails in APAC](https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac)**  
+Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge…  
+<sub>`Dark Reading`</sub>
+
+**[Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)**  
+KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on…  
+<sub>`Krebs on Security`</sub>
+
 **[Wyoming latest state to declare state of emergency after series of cyber intrusions](https://therecord.media/wyoming-state-government-cyberattacks)**  
 The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled…  
 <sub>`The Record`</sub>
@@ -77,18 +89,6 @@ Sony quietly changed its privacy policy in September to state that it can use Pl
 
 **[Hackers exploit critical RCE flaw in ByteDance AI agent](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/)**  
 A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands…  
-<sub>`BleepingComputer`</sub>
-
-**[Google Working to Identify Hacker Who Stole Gemini AI Code](https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/)**  
-A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify…  
-<sub>`SecurityWeek`</sub>
-
-**[Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty](https://therecord.media/starlink-hack-vienna-students)**  
-Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating…  
-<sub>`The Record`</sub>
-
-**[Wyoming declares state of emergency after flood of cyberattacks](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/)**  
-The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems…  
 <sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
