@@ -60,36 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)**  
-<sub>`Dark Reading`</sub>
+**[NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/)**  
+The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic…  
+<sub>`BleepingComputer`</sub>
 
-**[Slovakia confirms cyberattack on government systems](https://therecord.media/slovakia-cyberattack-government-office)**  
-Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a…  
+**[Intelligence and security agencies specify four cryptologic algorithms that need attention now](https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades)**  
+The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should…  
 <sub>`The Record`</sub>
 
-**[Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/)**  
-Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring…  
-<sub>`BleepingComputer`</sub>
-
-**[AI agents breached dozens of systems in Uzbekistan hacking campaign](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan)**  
-A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in…  
+**[Snap to pay $350 million and make sweeping changes in deal over child safety harms](https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement)**  
+A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.  
 <sub>`The Record`</sub>
 
-**[26-year-old Linux glibc flaw gives hackers root on most distros](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/)**  
-A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations…  
-<sub>`BleepingComputer`</sub>
+**[Rhode Island cancels New Year court dates after cyberattack](https://therecord.media/rhode-island-cancels-court-dates-after-incident)**  
+The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending…  
+<sub>`The Record`</sub>
 
-**[New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)**  
-Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can…  
-<sub>`The Hacker News`</sub>
+**[Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand](https://therecord.media/singapore-cyberattacks-hiv-ai)**  
+A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing…  
+<sub>`The Record`</sub>
 
-**[Coinbase says Christmas Day hack didn't affect customer funds](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/)**  
-Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any…  
-<sub>`BleepingComputer`</sub>
-
-**[Oscar Health Data Breaches Impact 8.1 Million People](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)**  
-Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data…  
+**[CISA Urges Immediate Patching of Seven Exploited Vulnerabilities](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)**  
+The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA…  
 <sub>`SecurityWeek`</sub>
+
+**[Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/)**  
+Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick…  
+<sub>`BleepingComputer`</sub>
+
+**[Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/)**  
+An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in…  
+<sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
 
