@@ -60,37 +60,36 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[Spanish soccer federation hit by cyberattack ahead of winter transfer window](https://therecord.media/spain-football-rfef-cyberattack)**  
-Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.  
+**[Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/)**  
+Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks…  
+<sub>`BleepingComputer`</sub>
+
+**[Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)**  
+Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its…  
+<sub>`BleepingComputer`</sub>
+
+**[Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)**  
+Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]  
+<sub>`BleepingComputer`</sub>
+
+**[ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)**  
+ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its…  
+<sub>`The Hacker News`</sub>
+
+**[Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)**  
+Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]  
+<sub>`BleepingComputer`</sub>
+
+**[Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand](https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom)**  
+The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month…  
 <sub>`The Record`</sub>
 
-**[GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)**  
-GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to…  
-<sub>`The Hacker News`</sub>
+**[Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security)**  
+<sub>`Dark Reading`</sub>
 
-**[European banks shut off online services as cyberattacks surge](https://therecord.media/european-banks-shut-online-services-amid-ai-fears)**  
-At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a…  
+**[France pulls the plug on state websites amid ‘unprecedented’ hacks](https://therecord.media/france-cyberattacks-website-offline)**  
+The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister…  
 <sub>`The Record`</sub>
-
-**[In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/)**  
-Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google…  
-<sub>`SecurityWeek`</sub>
-
-**[Third VMware vCenter Flaw Flagged as Exploited in Two Months](https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/)**  
-CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third…  
-<sub>`SecurityWeek`</sub>
-
-**[Zoho Customer Data Exfiltrated in Social Engineering Attack](https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/)**  
-Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in…  
-<sub>`SecurityWeek`</sub>
-
-**[Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)**  
-Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this…  
-<sub>`The Hacker News`</sub>
-
-**[CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)**  
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom…  
-<sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
 
