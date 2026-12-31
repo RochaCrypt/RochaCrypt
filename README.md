@@ -60,6 +60,18 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
+**[NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)**  
+The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and…  
+<sub>`The Hacker News`</sub>
+
+**[Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)**  
+Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to "copy information from the…  
+<sub>`The Hacker News`</sub>
+
+**[AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)**  
+An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of…  
+<sub>`The Hacker News`</sub>
+
 **[NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/)**  
 The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic…  
 <sub>`BleepingComputer`</sub>
@@ -79,18 +91,6 @@ The Rhode Island Judiciary said the incident began on Sunday, December 27 and fo
 **[Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand](https://therecord.media/singapore-cyberattacks-hiv-ai)**  
 A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing…  
 <sub>`The Record`</sub>
-
-**[CISA Urges Immediate Patching of Seven Exploited Vulnerabilities](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)**  
-The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA…  
-<sub>`SecurityWeek`</sub>
-
-**[Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/)**  
-Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick…  
-<sub>`BleepingComputer`</sub>
-
-**[Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/)**  
-An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in…  
-<sub>`BleepingComputer`</sub>
 
 <!-- CYBER-NEWS:END -->
 
