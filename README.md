@@ -60,37 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
-**[NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)**  
-The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and…  
+**[Spanish soccer federation hit by cyberattack ahead of winter transfer window](https://therecord.media/spain-football-rfef-cyberattack)**  
+Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.  
+<sub>`The Record`</sub>
+
+**[GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)**  
+GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to…  
 <sub>`The Hacker News`</sub>
 
-**[Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)**  
-Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to "copy information from the…  
+**[European banks shut off online services as cyberattacks surge](https://therecord.media/european-banks-shut-online-services-amid-ai-fears)**  
+At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a…  
+<sub>`The Record`</sub>
+
+**[In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/)**  
+Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google…  
+<sub>`SecurityWeek`</sub>
+
+**[Third VMware vCenter Flaw Flagged as Exploited in Two Months](https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/)**  
+CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third…  
+<sub>`SecurityWeek`</sub>
+
+**[Zoho Customer Data Exfiltrated in Social Engineering Attack](https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/)**  
+Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in…  
+<sub>`SecurityWeek`</sub>
+
+**[Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)**  
+Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this…  
 <sub>`The Hacker News`</sub>
 
-**[AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)**  
-An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of…  
+**[CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)**  
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom…  
 <sub>`The Hacker News`</sub>
-
-**[NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/)**  
-The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic…  
-<sub>`BleepingComputer`</sub>
-
-**[Intelligence and security agencies specify four cryptologic algorithms that need attention now](https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades)**  
-The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should…  
-<sub>`The Record`</sub>
-
-**[Snap to pay $350 million and make sweeping changes in deal over child safety harms](https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement)**  
-A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.  
-<sub>`The Record`</sub>
-
-**[Rhode Island cancels New Year court dates after cyberattack](https://therecord.media/rhode-island-cancels-court-dates-after-incident)**  
-The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending…  
-<sub>`The Record`</sub>
-
-**[Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand](https://therecord.media/singapore-cyberattacks-hiv-ai)**  
-A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing…  
-<sub>`The Record`</sub>
 
 <!-- CYBER-NEWS:END -->
 
