@@ -60,36 +60,37 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
+**[New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies](https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/)**  
+A new iOS 27 exploit kit named "d0wnp0ur" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal…  
+<sub>`BleepingComputer`</sub>
+
+**[AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)**  
+Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work…  
+<sub>`The Hacker News`</sub>
+
+**[ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)**  
+ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial…  
+<sub>`The Hacker News`</sub>
+
+**[Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html)**  
+Anthropic has confirmed that it "unintentionally" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two…  
+<sub>`The Hacker News`</sub>
+
+**[Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)**  
+Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports…  
+<sub>`The Hacker News`</sub>
+
+**[Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)**  
+Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an…  
+<sub>`The Hacker News`</sub>
+
+**[CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)**  
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security…  
+<sub>`The Hacker News`</sub>
+
 **[ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)**  
 Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to…  
 <sub>`The Hacker News`</sub>
-
-**[Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/)**  
-Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks…  
-<sub>`BleepingComputer`</sub>
-
-**[Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)**  
-Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its…  
-<sub>`BleepingComputer`</sub>
-
-**[Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)**  
-Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]  
-<sub>`BleepingComputer`</sub>
-
-**[ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)**  
-ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its…  
-<sub>`The Hacker News`</sub>
-
-**[Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)**  
-Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]  
-<sub>`BleepingComputer`</sub>
-
-**[Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand](https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom)**  
-The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month…  
-<sub>`The Record`</sub>
-
-**[Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security)**  
-<sub>`Dark Reading`</sub>
 
 <!-- CYBER-NEWS:END -->
 
