@@ -60,6 +60,10 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
+**[ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)**  
+Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to…  
+<sub>`The Hacker News`</sub>
+
 **[Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/)**  
 Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks…  
 <sub>`BleepingComputer`</sub>
@@ -86,10 +90,6 @@ The company said it received the demand on December 30 and was investigating whe
 
 **[Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security)**  
 <sub>`Dark Reading`</sub>
-
-**[France pulls the plug on state websites amid ‘unprecedented’ hacks](https://therecord.media/france-cyberattacks-website-offline)**  
-The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister…  
-<sub>`The Record`</sub>
 
 <!-- CYBER-NEWS:END -->
 
