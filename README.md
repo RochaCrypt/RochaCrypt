@@ -60,6 +60,18 @@ Throughout my career I have led programmes spanning SOC development, EDR/XDR dep
 
 <!-- CYBER-NEWS:START -->
 
+**[Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down](https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html)**  
+Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and "funds have been…  
+<sub>`The Hacker News`</sub>
+
+**[Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses](https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html)**  
+Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing…  
+<sub>`The Hacker News`</sub>
+
+**[Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software](https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html)**  
+AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by…  
+<sub>`The Hacker News`</sub>
+
 **[New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html)**  
 The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser…  
 <sub>`The Hacker News`</sub>
@@ -78,18 +90,6 @@ ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanne
 
 **[Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html)**  
 Anthropic has confirmed that it "unintentionally" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two…  
-<sub>`The Hacker News`</sub>
-
-**[Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)**  
-Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports…  
-<sub>`The Hacker News`</sub>
-
-**[Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)**  
-Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an…  
-<sub>`The Hacker News`</sub>
-
-**[CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)**  
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security…  
 <sub>`The Hacker News`</sub>
 
 <!-- CYBER-NEWS:END -->
